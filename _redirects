@@ -1,0 +1,10 @@
+# Tracked links for each platform. Put the matching short link in that platform's bio.
+# Each one sends visitors to the home page with a source tag, so clicks can be counted per platform.
+# Redirect behavior on Cloudflare Pages is UNVERIFIED until tested after the first deploy.
+/yt  /?utm_source=youtube&utm_medium=social&utm_campaign=bio  302
+/tt  /?utm_source=tiktok&utm_medium=social&utm_campaign=bio  302
+/ig  /?utm_source=instagram&utm_medium=social&utm_campaign=bio  302
+/fb  /?utm_source=facebook&utm_medium=social&utm_campaign=bio  302
+/th  /?utm_source=threads&utm_medium=social&utm_campaign=bio  302
+/li  /?utm_source=linkedin&utm_medium=social&utm_campaign=bio  302
+/x   /?utm_source=x&utm_medium=social&utm_campaign=bio  302
